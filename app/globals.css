@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* ===== TOKENS VISUAIS - SISTEMA MÉDICO ===== */
+
+:root {
+  --blue-med: #0b5ed7;
+  --gray-bg: #f1f5f9;
+  --gray-border: #e5e7eb;
+  --gray-text: #374151;
+}
+
+body {
+  font-size: 13px;
+}
+
+input,
+textarea,
+select {
+  height: 32px;
+  font-size: 13px;
+}
+
+textarea {
+  height: auto;
+}
+
+label {
+  font-size: 12px;
+}
+.input {
+  width: 100%;
+  background-color: #f8fafc;
+  border: 1px solid var(--gray-border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--blue-med);
+  background-color: #ffffff;
+}
+/* ===== SEÇÕES / CARDS (ESTILO PRESCREVENDO) ===== */
+
+.section {
+  background: #ffffff;
+  border: 1px solid var(--gray-border);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.section-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
